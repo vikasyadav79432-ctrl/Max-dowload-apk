@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">VideoMax Downloader</string>
+    <string name="app_tagline">Authorized Media Manager</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Header & Network -->
+    <string name="cd_app_logo">VideoMax Downloader logo</string>
+    <string name="cd_settings_button">Open settings</string>
+    <string name="status_online_wifi">Wi-Fi Ready</string>
+    <string name="status_online_cellular">Mobile Data</string>
+    <string name="status_offline">Offline</string>
+
+    <!-- Home URL Input -->
+    <string name="url_section_title">Inspect Authorized Media URL</string>
+    <string name="url_section_subtitle">Paste an HTTPS direct video URL, Internet Archive page, or official YouTube link.</string>
+    <string name="url_input_label">Video URL (HTTPS)</string>
+    <string name="url_input_placeholder">https://example.com/video.mp4</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_validate">Validate URL</string>
+    <string name="action_validating">Inspecting…</string>
+    <string name="sample_links_header">Try Public-Domain Test Links</string>
+
+    <!-- Video Inspection -->
+    <string name="video_formats_title">Available Legal Formats</string>
+    <string name="video_formats_subtitle">Only formats actually served by the source are listed.</string>
+    <string name="action_download_now">Download Selected Format</string>
+    <string name="action_open_youtube">Open in YouTube App</string>
+    <string name="action_open_browser">Open in Browser</string>
+    <string name="youtube_policy_title">Official YouTube Link Detected</string>
+    <string name="youtube_policy_body">VideoMax respects YouTube Terms of Service and never extracts streams using unofficial APIs. To watch or use official offline downloads (where available), open this video directly in the official YouTube app.</string>
+    <string name="unsupported_source_badge">Not Downloadable</string>
+    <string name="size_unknown">Size unknown</string>
+    <string name="resumable_badge">Pause/Resume Supported</string>
+    <string name="single_stream_badge">Standard Stream</string>
+
+    <!-- Downloads Screen -->
+    <string name="downloads_title">Active Downloads</string>
+    <string name="downloads_empty_title">No Active Downloads</string>
+    <string name="downloads_empty_subtitle">Validate an authorized HTTPS video link on the Home tab to start downloading.</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Download History</string>
+    <string name="history_empty_title">History Is Empty</string>
+    <string name="history_empty_subtitle">Completed, cancelled, and failed downloads appear here with file details.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_completed">Completed</string>
+    <string name="filter_failed">Failed</string>
+    <string name="action_play">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Remove</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_folder_section">Download Folder</string>
+    <string name="settings_engine_section">Download Engine &amp; Network</string>
+    <string name="settings_theme_section">Appearance Theme</string>
+    <string name="settings_storage_section">Device Storage</string>
+    <string name="settings_data_section">History &amp; About</string>
+    <string name="settings_wifi_only">Wi-Fi Only Downloads</string>
+    <string name="settings_wifi_only_desc">Prevent large video downloads over cellular mobile data.</string>
+    <string name="settings_use_dm">Use Android DownloadManager</string>
+    <string name="settings_use_dm_desc">Use Android\'s native background manager for standard folders. Turn off to enable true Pause &amp; Resume on servers that support byte ranges.</string>
+    <string name="settings_clear_history">Clear Download History</string>
+    <string name="settings_clear_history_desc">Remove completed and failed entries from the history list.</string>
+    <string name="settings_app_version">App Version</string>
+    <string name="settings_privacy_policy">Privacy Policy &amp; Legal Notice</string>
+    <string name="settings_privacy_policy_desc">Data handling, HTTPS security, and copyright compliance.</string>
+    <string name="action_choose_custom_folder">Pick Custom Folder (SAF)</string>
+    <string name="dialog_clear_history_title">Clear download history?</string>
+    <string name="dialog_clear_history_body">This removes finished and cancelled records from VideoMax Downloader. Files already saved to your device storage will remain untouched.</string>
+    <string name="action_confirm_clear">Clear All</string>
+    <string name="action_dismiss">Cancel</string>
+    <string name="action_close">Close</string>
+
+    <!-- Privacy Policy Content -->
+    <string name="privacy_policy_content">VideoMax Downloader is designed as a privacy-first, local Android utility.\n\n1. Zero Personal Data Collection: We do not collect, sell, or transmit your browsing history, downloaded files, or personal identity to any external analytics or tracking servers.\n\n2. Direct HTTPS Connections: URL validation and downloads connect directly from your device to the media server you specify using encrypted HTTPS connections.\n\n3. On-Device Storage: Download history and preferences are stored locally on your Android device using Room and DataStore. You can clear your history at any time in Settings.\n\n4. Legal &amp; Copyright Compliance: VideoMax Downloader does not bypass DRM, authentication paywalls, or YouTube restrictions. Users are solely responsible for ensuring they have authorization or rights to download any media file.</string>
+
+    <!-- Messages -->
+    <string name="msg_clipboard_empty">Clipboard is empty</string>
+    <string name="msg_url_pasted">URL pasted from clipboard</string>
+    <string name="msg_no_internet">No internet connection. Please check Wi-Fi or mobile data.</string>
+    <string name="msg_wifi_only_blocked">Wi-Fi Only mode is enabled in Settings. Connect to Wi-Fi or disable Wi-Fi Only to download.</string>
+    <string name="msg_download_started">Download started</string>
+    <string name="msg_history_cleared">Download history cleared</string>
+    <string name="msg_file_not_found">Downloaded file could not be opened or was moved from storage.</string>
+    <string name="msg_storage_permission_needed">Storage permission is required on Android 8–9 to save into public Downloads.</string>
+    <string name="msg_folder_updated">Download folder updated</string>
+</resources>

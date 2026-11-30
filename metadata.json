@@ -1,0 +1,6 @@
+{
+  "name": "VideoMax Downloader",
+  "description": "A premium dark-themed Android video management and download manager supporting authorized direct video URLs, HLS streams, DownloadManager integration, and official YouTube link handling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
